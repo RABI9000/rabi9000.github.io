@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" fill="none">
+  <rect width="880" height="560" fill="#ECE9E1"/>
+
+  <!-- window chrome -->
+  <rect x="0" y="0" width="880" height="48" fill="#0E0E0F"/>
+  <rect x="20" y="19" width="11" height="11" fill="#2230FF"/>
+  <rect x="38" y="19" width="11" height="11" fill="#ECE9E1"/>
+  <rect x="56" y="19" width="11" height="11" fill="#ECE9E1"/>
+  <text x="84" y="29" fill="#ECE9E1" font-family="ui-monospace,monospace" font-size="13" letter-spacing="1.4">CREDIT CARD FRAUD — DETECTION PIPELINE</text>
+  <text x="740" y="29" fill="#8b96ff" font-family="ui-monospace,monospace" font-size="11">5-FOLD CV</text>
+
+  <!-- confusion matrix panel -->
+  <rect x="20" y="68" width="400" height="256" fill="#ECE9E1" stroke="#0E0E0F" stroke-width="2"/>
+  <text x="34" y="94" fill="#0E0E0F" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1">CONFUSION MATRIX</text>
+
+  <!-- headers -->
+  <text x="265" y="126" fill="#0E0E0F" font-family="ui-monospace,monospace" font-size="9" letter-spacing="1.5" text-anchor="middle">PREDICTED</text>
+  <text x="200" y="142" fill="#0E0E0F" fill-opacity="0.55" font-family="ui-monospace,monospace" font-size="9" text-anchor="middle">LEGIT</text>
+  <text x="330" y="142" fill="#0E0E0F" fill-opacity="0.55" font-family="ui-monospace,monospace" font-size="9" text-anchor="middle">FRAUD</text>
+  <text x="52" y="228" fill="#0E0E0F" font-family="ui-monospace,monospace" font-size="9" letter-spacing="1.5" text-anchor="middle" transform="rotate(-90 52 228)">ACTUAL</text>
+  <text x="132" y="186" fill="#0E0E0F" fill-opacity="0.55" font-family="ui-monospace,monospace" font-size="9" text-anchor="end">LEGIT</text>
+  <text x="132" y="266" fill="#0E0E0F" fill-opacity="0.55" font-family="ui-monospace,monospace" font-size="9" text-anchor="end">FRAUD</text>
+
+  <!-- cells -->
+  <rect x="140" y="148" width="120" height="68" fill="#2230FF" fill-opacity="0.12" stroke="#0E0E0F" stroke-width="1.5"/>
+  <rect x="270" y="148" width="120" height="68" fill="#E3DFD4" stroke="#0E0E0F" stroke-width="1.5"/>
+  <rect x="140" y="228" width="120" height="68" fill="#E3DFD4" stroke="#0E0E0F" stroke-width="1.5"/>
+  <rect x="270" y="228" width="120" height="68" fill="#2230FF" stroke="#0E0E0F" stroke-width="1.5"/>
+
+  <text x="148" y="164" fill="#0E0E0F" fill-opacity="0.5" font-family="ui-monospace,monospace" font-size="8">TN</text>
+  <text x="278" y="164" fill="#0E0E0F" fill-opacity="0.5" font-family="ui-monospace,monospace" font-size="8">FP</text>
+  <text x="148" y="244" fill="#0E0E0F" fill-opacity="0.5" font-family="ui-monospace,monospace" font-size="8">FN</text>
+  <text x="278" y="244" fill="#FFFFFF" fill-opacity="0.7" font-family="ui-monospace,monospace" font-size="8">TP</text>
+
+  <text x="200" y="192" fill="#0E0E0F" font-family="Arial,sans-serif" font-weight="800" font-size="28" letter-spacing="-1" text-anchor="middle">8201</text>
+  <text x="330" y="190" fill="#0E0E0F" font-family="Arial,sans-serif" font-weight="800" font-size="22" letter-spacing="-1" text-anchor="middle">18</text>
+  <text x="200" y="270" fill="#0E0E0F" font-family="Arial,sans-serif" font-weight="800" font-size="22" letter-spacing="-1" text-anchor="middle">09</text>
+  <text x="330" y="272" fill="#FFFFFF" font-family="Arial,sans-serif" font-weight="800" font-size="28" letter-spacing="-1" text-anchor="middle">247</text>
+
+  <text x="34" y="316" fill="#0E0E0F" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1">RANDOM FOREST · PRECISION 93.5%</text>
+
+  <!-- ROC panel -->
+  <rect x="452" y="68" width="408" height="256" fill="#ECE9E1" stroke="#0E0E0F" stroke-width="2"/>
+  <text x="466" y="94" fill="#0E0E0F" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1">ROC CURVE</text>
+  <!-- axes -->
+  <line x1="500" y1="292" x2="836" y2="292" stroke="#0E0E0F" stroke-width="1.5"/>
+  <line x1="500" y1="292" x2="500" y2="112" stroke="#0E0E0F" stroke-width="1.5"/>
+  <line x1="500" y1="292" x2="836" y2="112" stroke="#0E0E0F" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <!-- area under curve -->
+  <path d="M500 292 L510 250 L528 212 L560 176 L610 150 L680 130 L760 118 L836 112 L836 292 Z" fill="#2230FF" fill-opacity="0.12"/>
+  <polyline points="500,292 510,250 528,212 560,176 610,150 680,130 760,118 836,112" fill="none" stroke="#2230FF" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="510" y="126" fill="#0E0E0F" fill-opacity="0.55" font-family="ui-monospace,monospace" font-size="9">TPR ↑</text>
+  <text x="806" y="284" fill="#0E0E0F" fill-opacity="0.55" font-family="ui-monospace,monospace" font-size="9" text-anchor="end">FPR →</text>
+  <!-- AUC callout -->
+  <text x="690" y="232" fill="#0E0E0F" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1">AUC</text>
+  <text x="688" y="272" fill="#2230FF" font-family="Arial,sans-serif" font-weight="800" font-size="38" letter-spacing="-2">0.89</text>
+  <text x="466" y="316" fill="#0E0E0F" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1">RF vs LOGISTIC REGRESSION</text>
+
+  <!-- flagged transactions card -->
+  <rect x="20" y="340" width="540" height="200" fill="#0E0E0F"/>
+  <text x="36" y="368" fill="#8b96ff" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1">FLAGGED TRANSACTIONS · LIVE SCORE</text>
+  <rect x="36" y="382" width="508" height="1.5" fill="#2a2a30"/>
+  <g font-family="ui-monospace,monospace" font-size="12">
+    <text x="36" y="410" fill="#ECE9E1">TXN #A4471</text>
+    <text x="190" y="410" fill="#ECE9E1">$2,140.00</text>
+    <text x="340" y="410" fill="#ff6b6b">0.97</text>
+    <rect x="446" y="401" width="10" height="10" fill="#ff6b6b"/>
+    <text x="464" y="410" fill="#ff6b6b">FRAUD</text>
+    <line x1="36" y1="422" x2="544" y2="422" stroke="#2a2a30" stroke-width="1"/>
+
+    <text x="36" y="444" fill="#ECE9E1">TXN #B1190</text>
+    <text x="190" y="444" fill="#ECE9E1">$89.50</text>
+    <text x="340" y="444" fill="#8b96ff">0.12</text>
+    <rect x="446" y="435" width="10" height="10" fill="#5fd08a"/>
+    <text x="464" y="444" fill="#5fd08a">LEGIT</text>
+    <line x1="36" y1="456" x2="544" y2="456" stroke="#2a2a30" stroke-width="1"/>
+
+    <text x="36" y="478" fill="#ECE9E1">TXN #C8852</text>
+    <text x="190" y="478" fill="#ECE9E1">$5,499.00</text>
+    <text x="340" y="478" fill="#ff6b6b">0.94</text>
+    <rect x="446" y="469" width="10" height="10" fill="#ff6b6b"/>
+    <text x="464" y="478" fill="#ff6b6b">FRAUD</text>
+    <line x1="36" y1="490" x2="544" y2="490" stroke="#2a2a30" stroke-width="1"/>
+
+    <text x="36" y="512" fill="#ECE9E1">TXN #D2031</text>
+    <text x="190" y="512" fill="#ECE9E1">$12.99</text>
+    <text x="340" y="512" fill="#8b96ff">0.04</text>
+    <rect x="446" y="503" width="10" height="10" fill="#5fd08a"/>
+    <text x="464" y="512" fill="#5fd08a">LEGIT</text>
+  </g>
+
+  <!-- stat blocks -->
+  <rect x="572" y="340" width="288" height="96" fill="#2230FF"/>
+  <text x="588" y="404" fill="#FFFFFF" font-family="Arial,sans-serif" font-weight="800" font-size="46" letter-spacing="-2">0.89</text>
+  <text x="724" y="388" fill="#FFFFFF" font-family="ui-monospace,monospace" font-size="11">ROC-AUC</text>
+  <text x="724" y="404" fill="#cdd2ff" font-family="ui-monospace,monospace" font-size="11">RF MODEL</text>
+  <rect x="572" y="444" width="288" height="96" fill="#ECE9E1" stroke="#0E0E0F" stroke-width="2"/>
+  <text x="588" y="504" fill="#0E0E0F" font-family="Arial,sans-serif" font-weight="800" font-size="40" letter-spacing="-2">&lt;1%</text>
+  <text x="700" y="490" fill="#0E0E0F" font-family="ui-monospace,monospace" font-size="11">FRAUD RATE</text>
+  <text x="700" y="506" fill="#0E0E0F" font-family="ui-monospace,monospace" font-size="11">SMOTE BAL.</text>
+</svg>

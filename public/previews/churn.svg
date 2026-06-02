@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" fill="none">
+  <rect width="880" height="560" fill="#ECE9E1"/>
+
+  <!-- window chrome -->
+  <rect x="0" y="0" width="880" height="48" fill="#0E0E0F"/>
+  <rect x="20" y="19" width="11" height="11" fill="#2230FF"/>
+  <rect x="38" y="19" width="11" height="11" fill="#ECE9E1"/>
+  <rect x="56" y="19" width="11" height="11" fill="#ECE9E1"/>
+  <text x="84" y="29" fill="#ECE9E1" font-family="ui-monospace,monospace" font-size="13" letter-spacing="1.4">CUSTOMER CHURN — RETENTION DASHBOARD</text>
+  <text x="734" y="29" fill="#8b96ff" font-family="ui-monospace,monospace" font-size="11">STREAMLIT</text>
+
+  <!-- sidebar -->
+  <rect x="20" y="68" width="220" height="472" fill="#E3DFD4" stroke="#0E0E0F" stroke-width="2"/>
+  <text x="34" y="96" fill="#0E0E0F" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1">SEGMENT FILTERS</text>
+  <line x1="34" y1="108" x2="226" y2="108" stroke="#0E0E0F" stroke-opacity="0.2" stroke-width="1.5"/>
+
+  <!-- contract -->
+  <text x="34" y="132" fill="#0E0E0F" fill-opacity="0.6" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1">CONTRACT</text>
+  <rect x="34" y="142" width="66" height="24" fill="#2230FF"/>
+  <text x="67" y="158" fill="#FFFFFF" font-family="ui-monospace,monospace" font-size="10" text-anchor="middle">MONTH</text>
+  <rect x="106" y="142" width="50" height="24" fill="none" stroke="#0E0E0F" stroke-width="1.5"/>
+  <text x="131" y="158" fill="#0E0E0F" font-family="ui-monospace,monospace" font-size="10" text-anchor="middle">1-YR</text>
+  <rect x="162" y="142" width="50" height="24" fill="none" stroke="#0E0E0F" stroke-width="1.5"/>
+  <text x="187" y="158" fill="#0E0E0F" font-family="ui-monospace,monospace" font-size="10" text-anchor="middle">2-YR</text>
+
+  <!-- tenure slider -->
+  <text x="34" y="198" fill="#0E0E0F" fill-opacity="0.6" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1">TENURE (MO)</text>
+  <text x="210" y="198" fill="#2230FF" font-family="Arial,sans-serif" font-weight="700" font-size="11" text-anchor="end">24</text>
+  <line x1="34" y1="214" x2="210" y2="214" stroke="#0E0E0F" stroke-opacity="0.25" stroke-width="3" stroke-linecap="round"/>
+  <line x1="34" y1="214" x2="120" y2="214" stroke="#2230FF" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="120" cy="214" r="7" fill="#2230FF" stroke="#0E0E0F" stroke-width="1.5"/>
+
+  <!-- monthly slider -->
+  <text x="34" y="256" fill="#0E0E0F" fill-opacity="0.6" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1">MONTHLY $</text>
+  <text x="210" y="256" fill="#2230FF" font-family="Arial,sans-serif" font-weight="700" font-size="11" text-anchor="end">$89</text>
+  <line x1="34" y1="272" x2="210" y2="272" stroke="#0E0E0F" stroke-opacity="0.25" stroke-width="3" stroke-linecap="round"/>
+  <line x1="34" y1="272" x2="160" y2="272" stroke="#2230FF" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="160" cy="272" r="7" fill="#2230FF" stroke="#0E0E0F" stroke-width="1.5"/>
+
+  <!-- internet -->
+  <text x="34" y="314" fill="#0E0E0F" fill-opacity="0.6" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1">INTERNET</text>
+  <rect x="34" y="324" width="58" height="24" fill="#2230FF"/>
+  <text x="63" y="340" fill="#FFFFFF" font-family="ui-monospace,monospace" font-size="10" text-anchor="middle">FIBER</text>
+  <rect x="98" y="324" width="44" height="24" fill="none" stroke="#0E0E0F" stroke-width="1.5"/>
+  <text x="120" y="340" fill="#0E0E0F" font-family="ui-monospace,monospace" font-size="10" text-anchor="middle">DSL</text>
+  <rect x="148" y="324" width="54" height="24" fill="none" stroke="#0E0E0F" stroke-width="1.5"/>
+  <text x="175" y="340" fill="#0E0E0F" font-family="ui-monospace,monospace" font-size="10" text-anchor="middle">NONE</text>
+
+  <!-- discount slider -->
+  <text x="34" y="380" fill="#0E0E0F" fill-opacity="0.6" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1">OFFER DISCOUNT</text>
+  <text x="210" y="380" fill="#2230FF" font-family="Arial,sans-serif" font-weight="700" font-size="11" text-anchor="end">15%</text>
+  <line x1="34" y1="396" x2="210" y2="396" stroke="#0E0E0F" stroke-opacity="0.25" stroke-width="3" stroke-linecap="round"/>
+  <line x1="34" y1="396" x2="104" y2="396" stroke="#2230FF" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="104" cy="396" r="7" fill="#2230FF" stroke="#0E0E0F" stroke-width="1.5"/>
+
+  <line x1="34" y1="430" x2="226" y2="430" stroke="#0E0E0F" stroke-opacity="0.2" stroke-width="1.5"/>
+  <!-- simulate button -->
+  <rect x="34" y="446" width="192" height="42" fill="#2230FF"/>
+  <text x="130" y="472" fill="#FFFFFF" font-family="Arial,sans-serif" font-weight="700" font-size="13" letter-spacing="1" text-anchor="middle">SIMULATE OFFER ▸</text>
+  <text x="34" y="512" fill="#0E0E0F" fill-opacity="0.6" font-family="ui-monospace,monospace" font-size="10">PROJECTED CHURN</text>
+  <text x="160" y="512" fill="#5fd08a" font-family="Arial,sans-serif" font-weight="700" font-size="12">72% → 58%</text>
+
+  <!-- churn probability donut -->
+  <rect x="260" y="68" width="290" height="220" fill="#ECE9E1" stroke="#0E0E0F" stroke-width="2"/>
+  <text x="274" y="94" fill="#0E0E0F" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1">CHURN PROBABILITY</text>
+  <circle cx="405" cy="176" r="56" fill="none" stroke="#0E0E0F" stroke-opacity="0.14" stroke-width="22"/>
+  <circle cx="405" cy="176" r="56" fill="none" stroke="#2230FF" stroke-width="22" stroke-dasharray="253.4 351.9" transform="rotate(-90 405 176)"/>
+  <text x="405" y="172" fill="#2230FF" font-family="Arial,sans-serif" font-weight="800" font-size="36" letter-spacing="-2" text-anchor="middle">72%</text>
+  <text x="405" y="192" fill="#0E0E0F" fill-opacity="0.6" font-family="ui-monospace,monospace" font-size="9" letter-spacing="1" text-anchor="middle">CHURN RISK</text>
+  <text x="274" y="270" fill="#0E0E0F" fill-opacity="0.6" font-family="ui-monospace,monospace" font-size="10">SEGMENT · MONTH-TO-MONTH</text>
+
+  <!-- KPI: accuracy -->
+  <rect x="566" y="68" width="294" height="104" fill="#2230FF"/>
+  <text x="584" y="144" fill="#FFFFFF" font-family="Arial,sans-serif" font-weight="800" font-size="46" letter-spacing="-2">85%</text>
+  <text x="704" y="118" fill="#FFFFFF" font-family="ui-monospace,monospace" font-size="11">MODEL</text>
+  <text x="704" y="134" fill="#FFFFFF" font-family="ui-monospace,monospace" font-size="11">ACCURACY</text>
+  <text x="704" y="150" fill="#cdd2ff" font-family="ui-monospace,monospace" font-size="10">GRID-SEARCH XGB</text>
+  <!-- KPI: recall -->
+  <rect x="566" y="180" width="294" height="108" fill="#ECE9E1" stroke="#0E0E0F" stroke-width="2"/>
+  <text x="584" y="250" fill="#0E0E0F" font-family="Arial,sans-serif" font-weight="800" font-size="42" letter-spacing="-2">+8%</text>
+  <text x="710" y="226" fill="#0E0E0F" font-family="ui-monospace,monospace" font-size="11">RECALL</text>
+  <text x="710" y="242" fill="#0E0E0F" font-family="ui-monospace,monospace" font-size="11">UPLIFT</text>
+  <text x="710" y="258" fill="#0E0E0F" fill-opacity="0.55" font-family="ui-monospace,monospace" font-size="10">FEAT. ENG.</text>
+
+  <!-- churn drivers bar chart -->
+  <rect x="260" y="300" width="600" height="240" fill="#ECE9E1" stroke="#0E0E0F" stroke-width="2"/>
+  <text x="274" y="326" fill="#0E0E0F" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1">TOP CHURN DRIVERS — FEATURE IMPORTANCE</text>
+
+  <text x="274" y="362" fill="#0E0E0F" font-family="ui-monospace,monospace" font-size="11">CONTRACT TYPE</text>
+  <rect x="440" y="350" width="360" height="18" fill="#2230FF"/>
+  <text x="810" y="364" fill="#0E0E0F" font-family="Arial,sans-serif" font-weight="700" font-size="12">0.31</text>
+
+  <text x="274" y="398" fill="#0E0E0F" font-family="ui-monospace,monospace" font-size="11">MONTHLY CHARGES</text>
+  <rect x="440" y="386" width="279" height="18" fill="#2230FF"/>
+  <text x="729" y="400" fill="#0E0E0F" font-family="Arial,sans-serif" font-weight="700" font-size="12">0.24</text>
+
+  <text x="274" y="434" fill="#0E0E0F" font-family="ui-monospace,monospace" font-size="11">TENURE</text>
+  <rect x="440" y="422" width="221" height="18" fill="#0E0E0F"/>
+  <text x="671" y="436" fill="#0E0E0F" font-family="Arial,sans-serif" font-weight="700" font-size="12">0.19</text>
+
+  <text x="274" y="470" fill="#0E0E0F" font-family="ui-monospace,monospace" font-size="11">TECH SUPPORT</text>
+  <rect x="440" y="458" width="139" height="18" fill="#0E0E0F"/>
+  <text x="589" y="472" fill="#0E0E0F" font-family="Arial,sans-serif" font-weight="700" font-size="12">0.12</text>
+
+  <text x="274" y="506" fill="#0E0E0F" font-family="ui-monospace,monospace" font-size="11">INTERNET TYPE</text>
+  <rect x="440" y="494" width="93" height="18" fill="#0E0E0F" fill-opacity="0.55"/>
+  <text x="543" y="508" fill="#0E0E0F" font-family="Arial,sans-serif" font-weight="700" font-size="12">0.08</text>
+</svg>
